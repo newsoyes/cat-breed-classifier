@@ -21,7 +21,12 @@
 * **Optimized for Cloud Deployment:** โมเดลผ่านการบีบอัดค่าน้ำหนักด้วย **FP16 Half-Precision Compression** เหลือเพียง ~57 MB ทำให้โหลดประมวลผลบน Cloud ได้รวดเร็ว
 
 ---
-👥 ผู้จัดทำและข้อมูลโครงงานโครงงานนี้เป็นส่วนหนึ่งของวิชาประมวลผลภาพดิจิทัลและการเตรียมข้อมูล (Image Dataset Cleaning & Machine Learning Pipeline):  หัวข้อโครงงาน: End-to-End Image Cleaning Pipeline to Cat Breed Classification Web Application[cite: 1]Repository ต้นทาง Pipeline: Data-Cleaning-Preprocessing-PipelineLive Web App: MeowVision AI on Streamlit Cloud
+👥 ผู้จัดทำและข้อมูลโครงงานโครงงานนี้เป็นส่วนหนึ่งของวิชาประมวลผลภาพดิจิทัลและการเตรียมข้อมูล 
+(Image Dataset Cleaning & Machine Learning Pipeline):  
+หัวข้อโครงงาน: End-to-End Image Cleaning Pipeline to Cat Breed Classification Web Applicationช
+Repository [ต้นทาง ](https://github.com/yuulululu/Data-Cleaning-Preprocessing-Pipeline-)
+Pipeline: Data-Cleaning-Preprocessing-PipelineLive 
+Web App: [MeowVision AI on Streamlit Cloud](https://cat-breed-classifier-pykoqmu7mjjmnjmzkpk9wr.streamlit.app/)
 ---
 ## 🏗️ สถาปัตยกรรมและกระบวนการพัฒนา (End-to-End Pipeline)
 
